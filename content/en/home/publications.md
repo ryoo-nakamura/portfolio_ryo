@@ -52,11 +52,11 @@ design:
 
 <div class="row mb-0 align-items-center">
   <div class="col-md-6 mb-2 mb-md-0 d-flex justify-content-center">
-    <img src="/media/publications/icassp_2023.png" style="height: 200px; width: auto; object-fit: contain;" alt="ICASSP 2023">
+    <img src="/media/publications/icassp_2023.png" style="height: 200px; width: auto; object-fit: contain;" alt="ICASSP 2024">
   </div>
   <div class="col-md-6">
     <h4 style="margin-bottom: 0px;">・Pseudo-outlier synthesis using q-Gaussian distributions for out-of-distribution detection</h4>
-    <span style="font-size: 80%"><strong>Ryo Nakamura</strong> 1,2, Ryu Tadokoro 3, Eisuke Yamagata 4, Yusuke Kondo 5, Kensho Hara 1, Hirokatsu Kataoka 1, Nakamasa Inoue 3 (1. AIST, 2. Fukuoka Univ., 3. Tohoku Univ., 4. Tokyo Univ., 5. Tokyo Institute of Technology), International Conference on Acoustics, Speech, and Signal Processing 2023 (ICASSP 2023) </span>
+    <span style="font-size: 80%"><strong>Ryo Nakamura</strong> 1,2, Ryu Tadokoro 3, Eisuke Yamagata 4, Yusuke Kondo 5, Kensho Hara 1, Hirokatsu Kataoka 1, Nakamasa Inoue 3 (1. AIST, 2. Fukuoka Univ., 3. Tohoku Univ., 4. Tokyo Univ., 5. Tokyo Institute of Technology), International Conference on Acoustics, Speech, and Signal Processing 2024 (ICASSP 2024) </span>
     <br><a class="btn btn-outline-primary btn-page-header btn-sm mt-1" href="https://doi.org/10.1109/ICASSP48485.2024.10448313" target="_blank" rel="noopener"><i class="fas fa-file-pdf mr-1"></i>Paper</a>
   </div>
 </div>
@@ -108,7 +108,7 @@ design:
   </div>
   <div class="col-md-6">
     <h4 style="margin-bottom: 0px;">・Rough Target Region Extraction with Background Learning</h4>
-    <span style="font-size: 80%"><strong>Ryo Nakamura</strong>, Yoshiaki Ueda, Masaru Tanaka, Jun Fijiki (Fukuoka University), International Workshop on Frontiers of Computer Vision 2023 (IW-FCV2023), 2023/2</span>
+    <span style="font-size: 80%"><strong>Ryo Nakamura</strong>, Yoshiaki Ueda, Masaru Tanaka, Jun Fujiki (Fukuoka University), International Workshop on Frontiers of Computer Vision 2023 (IW-FCV2023), 2023/2</span>
     <br><a class="btn btn-outline-primary btn-page-header btn-sm mt-1" href="https://link.springer.com/chapter/10.1007/978-981-99-4914-4_3" target="_blank" rel="noopener"><i class="fas fa-file-pdf mr-1"></i>Paper</a>
   </div>
 </div>

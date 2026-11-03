@@ -31,7 +31,7 @@ experience:
     date_end: '2020-08-01'
 
   - title: Research assistant (RA)
-    company: 産業総合技術研究所(AIST)
+    company: 産業技術総合研究所(AIST)
     company_url: 'https://www.airc.aist.go.jp/cvrt/'
     company_logo: aist
     location: Tsukuba, Ibaraki
