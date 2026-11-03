@@ -13,7 +13,7 @@ design:
 
 <div class="row mb-0 align-items-center">
   <div class="col-md-6 mb-2 mb-md-0 d-flex justify-content-center">
-    <img src="/media/publications/information_geometry.png" style="height: 200px; width: auto; object-fit: contain;" alt="Information Geometry">
+    <img src="/media/publications/information_geometry.webp" width="1083" height="369" loading="lazy" decoding="async" style="height: 200px; width: auto; object-fit: contain;" alt="Information Geometry">
   </div>
   <div class="col-md-6">
     <h4 style="margin-bottom: 0px;">・Simple variational inference based on minimizing Kullback–Leibler divergence</h4>
@@ -26,7 +26,7 @@ design:
 
 <div class="row mb-0 align-items-center">
   <div class="col-md-6 mb-2 mb-md-0 d-flex justify-content-center">
-    <img src="/media/publications/eccv_2024.png" style="height: 200px; width: auto; object-fit: contain;" alt="ECCV 2024">
+    <img src="/media/publications/eccv_2024.webp" width="1345" height="400" loading="lazy" decoding="async" style="height: 200px; width: auto; object-fit: contain;" alt="ECCV 2024">
   </div>
   <div class="col-md-6">
     <h4 style="margin-bottom: 0px;">・Scaling Backwards: Minimal Synthetic Pre-training?</h4>
@@ -39,7 +39,7 @@ design:
 
 <div class="row mb-0 align-items-center">
   <div class="col-md-6 mb-2 mb-md-0 d-flex justify-content-center">
-    <img src="/media/publications/double_descent.png" style="height: 200px; width: auto; object-fit: contain;" alt="Double Descent">
+    <img src="/media/publications/double_descent.webp" width="803" height="400" loading="lazy" decoding="async" style="height: 200px; width: auto; object-fit: contain;" alt="Double Descent">
   </div>
   <div class="col-md-6">
     <h4 style="margin-bottom: 0px;">・On the Relationship Between Double Descent of CNNs and Shape/Texture Bias Under Learning Process</h4>
@@ -52,7 +52,7 @@ design:
 
 <div class="row mb-0 align-items-center">
   <div class="col-md-6 mb-2 mb-md-0 d-flex justify-content-center">
-    <img src="/media/publications/icassp_2023.png" style="height: 200px; width: auto; object-fit: contain;" alt="ICASSP 2024">
+    <img src="/media/publications/icassp_2024.webp" width="250" height="205" loading="lazy" decoding="async" style="height: 200px; width: auto; object-fit: contain;" alt="ICASSP 2024">
   </div>
   <div class="col-md-6">
     <h4 style="margin-bottom: 0px;">・Pseudo-outlier synthesis using q-Gaussian distributions for out-of-distribution detection</h4>
@@ -65,7 +65,7 @@ design:
 
 <div class="row mb-0 align-items-center">
   <div class="col-md-6 mb-2 mb-md-0 d-flex justify-content-center">
-    <img src="/media/publications/bmvc.png" style="height: 200px; width: auto; object-fit: contain;" alt="BMVC 2023">
+    <img src="/media/publications/bmvc.webp" width="689" height="400" loading="lazy" decoding="async" style="height: 200px; width: auto; object-fit: contain;" alt="BMVC 2023">
   </div>
   <div class="col-md-6">
     <h4 style="margin-bottom: 0px;">・Primitive Geometry Segment Pre-training for 3D Medical Image Segmentation</h4>
@@ -78,7 +78,7 @@ design:
 
 <div class="row mb-0 align-items-center">
   <div class="col-md-6 mb-2 mb-md-0 d-flex justify-content-center">
-    <img src="/media/publications/iccv_2023.png" style="height: 200px; width: auto; object-fit: contain;" alt="ICCV 2023">
+    <img src="/media/publications/iccv_2023.webp" width="960" height="400" loading="lazy" decoding="async" style="height: 200px; width: auto; object-fit: contain;" alt="ICCV 2023">
   </div>
   <div class="col-md-6">
     <h4 style="margin-bottom: 0px;">・Pre-training Vision Transformers with Very Limited Synthesized Images</h4>
@@ -91,7 +91,7 @@ design:
 
 <div class="row mb-0 align-items-center">
   <div class="col-md-6 mb-2 mb-md-0 d-flex justify-content-center">
-    <img src="/media/publications/IROS.png" style="height: 200px; width: auto; object-fit: contain;" alt="IROS 2023">
+    <img src="/media/publications/IROS.webp" width="568" height="400" loading="lazy" decoding="async" style="height: 200px; width: auto; object-fit: contain;" alt="IROS 2023">
   </div>
   <div class="col-md-6">
     <h4 style="margin-bottom: 0px;">・Traffic Incident Database with Multiple Labels Including Various Perspective Environmental Information</h4>
@@ -104,7 +104,7 @@ design:
 
 <div class="row mb-0 align-items-center">
   <div class="col-md-6 mb-2 mb-md-0 d-flex justify-content-center">
-    <img src="/media/publications/iw-fcv.jpeg" style="height: 200px; width: auto; object-fit: contain;" alt="IW-FCV 2023">
+    <img src="/media/publications/iw-fcv.webp" width="703" height="400" loading="lazy" decoding="async" style="height: 200px; width: auto; object-fit: contain;" alt="IW-FCV 2023">
   </div>
   <div class="col-md-6">
     <h4 style="margin-bottom: 0px;">・Rough Target Region Extraction with Background Learning</h4>
