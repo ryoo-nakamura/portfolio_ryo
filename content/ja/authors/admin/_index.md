@@ -1,6 +1,6 @@
 ---
 # Display name
-title: Ryo Nakamura
+title: 中村 凌
 
 # Is this the primary user of the site?
 superuser: true
@@ -27,16 +27,16 @@ interests:
 # Education to show in About widget
 education:
   courses:
-  - course: Doctor of Science (Mathematics of Information)
-    institution: Fukuoka University 
+  - course: 博士（理学）
+    institution: 福岡大学
     year: 2024
 
-  - course: Master of Science (Mathematics of Information)
-    institution: Fukuoka University 
+  - course: 修士（理学）
+    institution: 福岡大学
     year: 2021
 
-  - course: Bachelor of Science (Mathematical Informatics in Society)
-    institution: Fukuoka University 
+  - course: 学士（理学）
+    institution: 福岡大学
     year: 2019
 
 # Social/Academic Networking
