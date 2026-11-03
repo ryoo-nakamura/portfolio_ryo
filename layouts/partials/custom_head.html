@@ -1,39 +1,98 @@
-{{/* ホームページにのみ Person 構造化データ(JSON-LD)を出力し、
+{{/* ホームページにのみ WebSite / ProfilePage / Person を @graph 1ブロックで出力し、
      Google の人物エンティティ認識・ナレッジパネル生成を助ける。
+     テーマ既定の WebSite は jsonld/website.html を空にして重複を止めている。
      SNS等を追加する場合は sameAs に本人プロフィールURLを足す。 */}}
 {{ if .IsHome }}
 {{- range .AllTranslations }}{{ if eq .Lang "en" }}
 <link rel="alternate" hreflang="x-default" href="{{ .Permalink }}" />
 {{- end }}{{ end }}
+{{- $ja := eq .Lang "ja" -}}
+{{- $avatar := "" -}}
+{{- with site.GetPage "/authors/admin" }}{{ $avatar = (.Resources.ByType "image").GetMatch "avatar*" }}{{ end }}
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Person",
-  "@id": "https://ryo-nakamura.netlify.app/#person",
-  {{- if eq .Lang "en" }}
-  "name": "Ryo Nakamura",
-  "alternateName": "中村 凌",
-  {{- else }}
-  "name": "中村 凌",
-  "alternateName": "Ryo Nakamura",
-  {{- end }}
-  "url": "https://ryo-nakamura.netlify.app/",
-  "image": {{ partial "functions/get_logo_url" . }},
-  "jobTitle": "AI Tech Lead",
-  "worksFor": {
-    "@type": "Organization",
-    "name": "Tenchijin Inc.",
-    "url": "https://tenchijin.co.jp/"
-  },
-  "alumniOf": {
-    "@type": "CollegeOrUniversity",
-    "name": "Fukuoka University"
-  },
-  "knowsAbout": ["Machine Learning", "Computer Vision", "Information Geometry", "Remote Sensing", "Satellite Data Analysis"],
-  "sameAs": [
-    "https://twitter.com/ryo123456789098",
-    "https://github.com/ryoo-nakamura",
-    "https://www.linkedin.com/in/ryo-nakamura-b77486263/"
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://ryo-nakamura.netlify.app/#website",
+      "url": "https://ryo-nakamura.netlify.app/",
+      "name": "Ryo Nakamura",
+      "alternateName": ["中村 凌", "中村凌"],
+      "inLanguage": ["en", "ja"],
+      "publisher": { "@id": "https://ryo-nakamura.netlify.app/#person" }
+    },
+    {
+      "@type": "ProfilePage",
+      "@id": {{ printf "%s#profilepage" .Permalink }},
+      "url": {{ .Permalink }},
+      "name": {{ site.Title }},
+      "inLanguage": {{ .Lang }},
+      {{- if not .Lastmod.IsZero }}
+      "dateModified": {{ .Lastmod.Format "2006-01-02T15:04:05-07:00" }},
+      {{- end }}
+      "isPartOf": { "@id": "https://ryo-nakamura.netlify.app/#website" },
+      "mainEntity": { "@id": "https://ryo-nakamura.netlify.app/#person" }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://ryo-nakamura.netlify.app/#person",
+      {{- if $ja }}
+      "name": "中村 凌",
+      "alternateName": ["Ryo Nakamura", "中村凌"],
+      "givenName": "凌",
+      "familyName": "中村",
+      "description": "株式会社天地人 AI Tech Lead。コンピュータビジョン研究者。福岡大学 博士（理学）。SatAI.challenge・cvpaper.challenge 運営。",
+      {{- else }}
+      "name": "Ryo Nakamura",
+      "alternateName": ["中村 凌", "中村凌"],
+      "givenName": "Ryo",
+      "familyName": "Nakamura",
+      "description": "AI Tech Lead at Tenchijin Inc. and computer vision researcher. Doctor of Science (Mathematics of Information), Fukuoka University. Organizer of SatAI.challenge and cvpaper.challenge.",
+      {{- end }}
+      "url": "https://ryo-nakamura.netlify.app/",
+      "mainEntityOfPage": { "@id": {{ printf "%s#profilepage" .Permalink }} },
+      {{- with $avatar }}
+      "image": {
+        "@type": "ImageObject",
+        "url": {{ .Permalink }},
+        "width": {{ .Width }},
+        "height": {{ .Height }}
+      },
+      {{- end }}
+      "jobTitle": "AI Tech Lead",
+      "worksFor": {
+        "@type": "Organization",
+        "name": {{ if $ja }}"株式会社天地人"{{ else }}"Tenchijin Inc."{{ end }},
+        "alternateName": {{ if $ja }}"Tenchijin Inc."{{ else }}"株式会社天地人"{{ end }},
+        "url": "https://tenchijin.co.jp/"
+      },
+      "affiliation": [
+        { "@type": "Organization", "name": "SatAI.challenge", "url": "https://www.sataichallenge.org/" },
+        { "@type": "Organization", "name": "cvpaper.challenge", "url": "http://xpaperchallenge.org/cv/" }
+      ],
+      "alumniOf": {
+        "@type": "CollegeOrUniversity",
+        "name": {{ if $ja }}"福岡大学"{{ else }}"Fukuoka University"{{ end }},
+        "alternateName": {{ if $ja }}"Fukuoka University"{{ else }}"福岡大学"{{ end }},
+        "url": "https://www.fukuoka-u.ac.jp/"
+      },
+      "hasCredential": {
+        "@type": "EducationalOccupationalCredential",
+        "credentialCategory": "degree",
+        "name": "Doctor of Science (Mathematics of Information)",
+        "recognizedBy": { "@type": "CollegeOrUniversity", "name": "Fukuoka University" }
+      },
+      "knowsAbout": [
+        "Machine Learning", "Computer Vision", "Information Geometry", "Remote Sensing", "Satellite Data Analysis"
+        {{- if $ja }}, "機械学習", "コンピュータビジョン", "情報幾何", "リモートセンシング", "衛星データ解析"{{ end }}
+      ],
+      "sameAs": [
+        "https://twitter.com/ryo123456789098",
+        "https://github.com/ryoo-nakamura",
+        "https://www.linkedin.com/in/ryo-nakamura-b77486263/"
+      ]
+    }
   ]
 }
 </script>
