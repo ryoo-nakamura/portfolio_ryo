@@ -87,7 +87,7 @@ experience:
     date_start: '2024-09-01'
     date_end: ''
     description: |2-
-      <a class="btn btn-outline-primary btn-page-header btn-sm" href="https://www.sataichallenge.org/" target="_blank" rel="noopener"><i class="fas fa-globe mr-1"></i>Website</a> <a class="btn btn-outline-primary btn-page-header btn-sm" href="https://speakerdeck.com/satai" target="_blank" rel="noopener"><i class="fab fa-speaker-deck mr-1"></i>Speaker Deck</a> <a class="btn btn-outline-primary btn-page-header btn-sm" href="https://www.youtube.com/@SatAI.challenge" target="_blank" rel="noopener"><i class="fab fa-youtube mr-1"></i>YouTube</a>
+      <a class="btn btn-outline-primary btn-page-header btn-sm" href="https://www.sataichallenge.org/" target="_blank" rel="noopener"><i class="fas fa-globe mr-1" aria-hidden="true"></i>Website</a> <a class="btn btn-outline-primary btn-page-header btn-sm" href="https://speakerdeck.com/satai" target="_blank" rel="noopener"><i class="fab fa-speaker-deck mr-1" aria-hidden="true"></i>Speaker Deck</a> <a class="btn btn-outline-primary btn-page-header btn-sm" href="https://www.youtube.com/@SatAI.challenge" target="_blank" rel="noopener"><i class="fab fa-youtube mr-1" aria-hidden="true"></i>YouTube</a>
 
 design:
   columns: '2'
