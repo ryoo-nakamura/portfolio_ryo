@@ -15,7 +15,7 @@ organizations:
 - name: 宇宙AIニキ
 
 # Short bio (displayed in user profile at end of posts)
-bio: My research interests include machine learning, computer vision, information geometry, and remote sensing.
+bio: Computer vision engineer working on satellite data × AI. AI Tech Lead at Tenchijin Inc.
 
 # Interests to show in About widget
 interests:
@@ -80,7 +80,7 @@ email: ""
 # Highlight the author in author lists? (true/false)
 highlight_name: false
 ---
-I am Ryo Nakamura (中村 凌), working as an AI Tech Lead at Tenchijin Inc. In my work, I tackle social problems by using Earth-related data to reduce costs and automate operations.
+I am Ryo Nakamura (中村 凌), a computer vision engineer working on satellite data × AI, and an AI Tech Lead at Tenchijin Inc. In my work, I tackle social problems by using Earth-related data to reduce costs and automate operations.
 
 Additionally, as personal activities, I organize the SatAI.challenge (a community for learning satellite data and AI) and cvpaper.challenge. Through these, I aim to boost the growth of satellite data, AI, and computer vision technologies in Japan.
 

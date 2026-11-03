@@ -15,7 +15,7 @@ organizations:
 - name: 宇宙AIニキ
 
 # Short bio (displayed in user profile at end of posts)
-bio: My research interests include distributed robotics, mobile computing and programmable matter.
+bio: 衛星データ×AI コンピュータビジョンのエンジニア。株式会社天地人 AI Tech Lead。
 
 # Interests to show in About widget
 interests:
@@ -80,7 +80,7 @@ email: ""
 # Highlight the author in author lists? (true/false)
 highlight_name: false
 ---
-株式会社天地人でAI Tech Leadを務めている中村凌です。業務では、地球に関するデータを用いて業務の低コスト化・自動化を通して社会課題への解決に取り組んでいます。
+衛星データ×AI コンピュータビジョンのエンジニアの中村凌です。株式会社天地人でAI Tech Leadを務めています。業務では、地球に関するデータを用いて業務の低コスト化・自動化を通して社会課題への解決に取り組んでいます。
 
 その他に個人的な活動としてSatAI.challengeという衛星データとAIの勉強会コミュニティとcvpaper.challengeの運営に携わっており、日本の衛星データとAIとCVの技術を活性化すべく活動しています。
 
