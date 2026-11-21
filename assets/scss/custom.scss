@@ -168,6 +168,20 @@ a {
   color: rgba(240, 240, 240, 0.8) !important;
 }
 
+// テーマのダーク表示は社名リンクを primary(#1565c0) にし、暗い背景とのコントラストが 2.9 しかない
+.dark .card .section-subheading a {
+  color: $space-light-purple;
+
+  &:hover {
+    color: $nebula-pink;
+  }
+}
+
+// フッターのリンクは周りの文字と色の差が小さいため下線で区別する
+.powered-by a {
+  text-decoration: underline;
+}
+
 // Publication カードのスタイル
 .pub-list-item {
   background: rgba(26, 26, 46, 0.1);
@@ -315,8 +329,9 @@ mark,
     color: $star-white;
   }
 
+  // $space-accent のままだと白文字とのコントラストが 4.3 で、小さい文字の基準 4.5 に届かない
   .lang-switch-item.active {
-    background: $space-accent;
+    background: #6158F5;
     color: #fff;
   }
 
