@@ -11,6 +11,18 @@ design:
   columns: "1"
 ---
 
+### 🎙️ 招待講演
+
+#### ・フィジカルAIと宇宙産業AIの現状：公開資料を基にした現状解説
+<span style="font-size: 80%"><strong>中村 凌</strong> (天地人)，岡山大学 AI-HPCパートナーズ 第9回講演会，2026/11/20</span> <a class="btn btn-outline-primary btn-page-header btn-sm" href="https://peatix.com/event/5247662" target="_blank" rel="noopener"><i class="fas fa-calendar-alt mr-1" aria-hidden="true"></i>Event</a>
+
+---
+
+#### ・最新研究の始め方
+<span style="font-size: 80%"><strong>中村 凌</strong> (福岡大)，Vision Engineering Workshop 2021 (ViEW2021) ，チュートリアルセッション，2021/12/2</span>
+
+---
+
 ### 👥 コミュニティ発表
 
 <div style="max-height: 28rem; overflow-y: auto; border: 1px solid rgba(127, 127, 127, 0.35); border-radius: 8px; padding: 0.75rem 1rem 0;">
@@ -141,11 +153,6 @@ design:
 
 #### ・カテゴリあたり 1 枚の生成画像で視覚特徴学習できるのか？
 <span style="font-size: 80%"><strong>中村 凌</strong> (福岡大, 産総研), 田所 龍 (東北大), 片岡 裕雄 (産総研)， Meeting on Image Recognition and Understanding(MIRU2022) ，2022/7/26</span>
-
----
-
-#### ・最新研究の始め方
-<span style="font-size: 80%"><strong>中村 凌</strong> (福岡大)，Vision Engineering Workshop 2021 (ViEW2021) ，チュートリアルセッション，2021/12/2</span>
 
 ---
 

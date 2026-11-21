@@ -11,6 +11,18 @@ design:
   columns: "1"
 ---
 
+### 🎙️ Invited Talks
+
+#### ・The Current State of Physical AI and AI in the Space Industry: An Overview Based on Public Materials
+<span style="font-size: 80%"><strong>Ryo Nakamura</strong> (Tenchijin Inc.), 9th AI-HPC Partners Lecture, Okayama University (in Japanese), 2026/11/20</span> <a class="btn btn-outline-primary btn-page-header btn-sm" href="https://peatix.com/event/5247662" target="_blank" rel="noopener"><i class="fas fa-calendar-alt mr-1" aria-hidden="true"></i>Event</a>
+
+---
+
+#### ・How to Start Latest Research
+<span style="font-size: 80%"><strong>Ryo Nakamura</strong> (Fukuoka Univ.), Vision Engineering Workshop 2021 (ViEW2021), Tutorial Session, 2021/12/2</span>
+
+---
+
 ### 👥 Community Presentations
 
 <div style="max-height: 28rem; overflow-y: auto; border: 1px solid rgba(127, 127, 127, 0.35); border-radius: 8px; padding: 0.75rem 1rem 0;">
@@ -141,11 +153,6 @@ design:
 
 #### ・Can Visual Features Be Learned with Only One Generated Image Per Category?
 <span style="font-size: 80%"><strong>Ryo Nakamura</strong> (Fukuoka Univ., AIST), Ryu Tadokoro (Tohoku Univ.), Hirokatsu Kataoka (AIST), Meeting on Image Recognition and Understanding (MIRU2022), 2022/7/26</span>
-
----
-
-#### ・How to Start Latest Research
-<span style="font-size: 80%"><strong>Ryo Nakamura</strong> (Fukuoka Univ.), Vision Engineering Workshop 2021 (ViEW2021), Tutorial Session, 2021/12/2</span>
 
 ---
 
