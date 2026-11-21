@@ -54,9 +54,10 @@ social:
   label: Follow me on Twitter
   display:
     header: true
-#- icon: graduation-cap  # Alternatively, use `google-scholar` icon from `ai` icon pack
-#  icon_pack: fas
-#  link: https://scholar.google.co.uk/citations?user=sIwtMXoAAAAJ
+- icon: graduation-cap
+  icon_pack: fas
+  link: https://scholar.google.com/citations?user=5OvrYxUAAAAJ
+  label: Google Scholar
 - icon: github
   icon_pack: fab
   link: https://github.com/ryoo-nakamura?tab=repositories
