@@ -13,7 +13,7 @@ design:
 
 ### 🎙️ Invited Talks
 
-#### ・The Current State of Physical AI and AI in the Space Industry: An Overview Based on Public Materials
+#### ・The Current State of Physical AI and AI in the Space Industry: An Overview Based on Publicly Available Sources
 <span style="font-size: 80%"><strong>Ryo Nakamura</strong> (Tenchijin Inc.), 9th AI-HPC Partners Lecture, Okayama University (in Japanese), 2026/11/20</span> <a class="btn btn-outline-primary btn-page-header btn-sm" href="https://peatix.com/event/5247662" target="_blank" rel="noopener"><i class="fas fa-calendar-alt mr-1" aria-hidden="true"></i>Event</a>
 
 ---
