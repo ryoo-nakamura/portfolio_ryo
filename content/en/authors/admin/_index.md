@@ -15,7 +15,7 @@ organizations:
 - name: 宇宙AIニキ
 
 # Short bio (displayed in user profile at end of posts)
-bio: Computer vision engineer working on satellite data × AI. AI Tech Lead at Tenchijin Inc.
+bio: AI Tech Lead at Tenchijin Inc. Data science, especially computer vision with satellite data.
 
 # Interests to show in About widget
 interests:
@@ -81,9 +81,8 @@ email: ""
 # Highlight the author in author lists? (true/false)
 highlight_name: false
 ---
-I am Ryo Nakamura (中村 凌), a computer vision engineer working on satellite data × AI, and an AI Tech Lead at Tenchijin Inc. In my work, I tackle social problems by using Earth-related data to reduce costs and automate operations.
+I am Ryo Nakamura (中村 凌), an AI Tech Lead at Tenchijin Inc. My expertise covers data science broadly, with a focus on computer vision using satellite data.
 
-Additionally, as personal activities, I organize the SatAI.challenge (a community for learning satellite data and AI) and cvpaper.challenge. Through these, I aim to boost the growth of satellite data, AI, and computer vision technologies in Japan.
+Outside of work, I serve as the PI of SatAI.challenge, a study community on satellite data and AI, and as a member of the cvpaper.challenge HQ, working to further energize satellite data, AI, and computer vision technologies in Japan.
 
 Under the supervision of Professor Jun Fujiki (formerly Professor Masaru Tanaka) at Fukuoka University and working as a research assistant under Hirokatsu Kataoka at the National Institute of Advanced Industrial Science and Technology (AIST), I gained experience in having papers accepted at top computer vision conferences and organizing workshops. I obtained my Doctor of Science degree in March 2024.
-

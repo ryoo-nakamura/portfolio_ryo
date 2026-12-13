@@ -15,7 +15,7 @@ organizations:
 - name: 宇宙AIニキ
 
 # Short bio (displayed in user profile at end of posts)
-bio: 衛星データ×AI コンピュータビジョンのエンジニア。株式会社天地人 AI Tech Lead。
+bio: 株式会社天地人 AI Tech Lead。専門はデータサイエンス全般で、主に衛星データを用いたコンピュータビジョン。
 
 # Interests to show in About widget
 interests:
@@ -81,10 +81,8 @@ email: ""
 # Highlight the author in author lists? (true/false)
 highlight_name: false
 ---
-衛星データ×AI コンピュータビジョンのエンジニアの中村凌です。株式会社天地人でAI Tech Leadを務めています。業務では、地球に関するデータを用いて業務の低コスト化・自動化を通して社会課題への解決に取り組んでいます。
+株式会社天地人でAI Tech Leadを務めている中村凌です。専門分野はData science分野全般で、主に衛星データを用いたコンピュータビジョンを専門としています。
 
-その他に個人的な活動としてSatAI.challengeという衛星データとAIの勉強会コミュニティとcvpaper.challengeの運営に携わっており、日本の衛星データとAIとCVの技術を活性化すべく活動しています。
+会社外でSatAI.challengeという衛星データとAIの勉強会コミュニティのPI，cvpaper.challengeのHQとして活動をしており、日本の衛星データとAIとCVの技術がより活性化できるように活動をしています。
 
 福岡大学 藤木淳先生(旧：田中勝先生)の指導と、産業技術総合研究所（産総研） 片岡裕雄さんの元でRAとして勤務しコンピュータビジョンのトップ会議採択・ワークショップ開催経験を経て、2023年度に博士（理学）を取得しました。
-
-
