@@ -4,7 +4,7 @@ active: true
 headless: true
 weight: 90
 
-title: 📄 Publication
+title: 📄 Publications
 subtitle:
 
 design:

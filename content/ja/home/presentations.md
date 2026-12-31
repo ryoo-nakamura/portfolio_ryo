@@ -4,7 +4,7 @@ active: true
 headless: true
 weight: 95
 
-title: 🎤 Presentation
+title: 🎤 Presentations
 subtitle:
 
 design:
