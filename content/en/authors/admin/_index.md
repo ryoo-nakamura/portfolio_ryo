@@ -15,7 +15,7 @@ organizations:
 - name: 宇宙AIニキ
 
 # Short bio (displayed in user profile at end of posts)
-bio: AI Tech Lead at Tenchijin Inc. Data science, especially computer vision with satellite data.
+bio: AI Tech Lead at Tenchijin Inc., working in data science with a focus on computer vision for satellite data.
 
 # Interests to show in About widget
 interests:
@@ -81,8 +81,8 @@ email: ""
 # Highlight the author in author lists? (true/false)
 highlight_name: false
 ---
-I am Ryo Nakamura (中村 凌), an AI Tech Lead at Tenchijin Inc. My expertise covers data science broadly, with a focus on computer vision using satellite data.
+I am Ryo Nakamura (中村 凌), AI Tech Lead at Tenchijin Inc. I work broadly across data science, with a particular focus on computer vision for satellite data.
 
-Outside of work, I serve as the PI of SatAI.challenge, a study community on satellite data and AI, and as a member of the cvpaper.challenge HQ, working to further energize satellite data, AI, and computer vision technologies in Japan.
+Outside of work, I lead SatAI.challenge, a study group on satellite data and AI, as its PI, and I help run cvpaper.challenge as a member of its HQ. Through both, I hope to help satellite data, AI, and computer vision technology thrive in Japan.
 
-Under the supervision of Professor Jun Fujiki (formerly Professor Masaru Tanaka) at Fukuoka University and working as a research assistant under Hirokatsu Kataoka at the National Institute of Advanced Industrial Science and Technology (AIST), I gained experience in having papers accepted at top computer vision conferences and organizing workshops. I obtained my Doctor of Science degree in March 2024.
+I received my Doctor of Science degree from Fukuoka University in March 2024. My advisors were Professor Jun Fujiki and, earlier, Professor Masaru Tanaka. During my doctoral studies, I also worked as a research assistant under Hirokatsu Kataoka at the National Institute of Advanced Industrial Science and Technology (AIST), publishing papers at top computer vision conferences and helping to organize workshops.
