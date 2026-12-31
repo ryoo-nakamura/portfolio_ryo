@@ -22,7 +22,7 @@ date_format: Jan 2006
 #   Leave `date_end` empty if it's your current employer.
 #   Begin multi-line descriptions with YAML's `|2-` multi-line prefix.
 experience:
-  - title: Intern (Data Scientist)
+  - title: Data Scientist Intern
     company: Ledge Inc.
     company_url: 'https://ledge.co.jp'
     company_logo: ledge
@@ -30,7 +30,7 @@ experience:
     date_start: '2020-07-14'
     date_end: '2020-08-01'
 
-  - title: Research Assistant (RA)
+  - title: Research Assistant
     company: National Institute of Advanced Industrial Science and Technology (AIST)
     company_url: 'https://www.airc.aist.go.jp/cvrt/'
     company_logo: aist
@@ -38,7 +38,7 @@ experience:
     date_start: '2021-05-06'
     date_end: '2024-03-31'
 
-  - title: cvpaper.challenge Headquarter
+  - title: cvpaper.challenge HQ Member
     company: cvpaper.challenge
     company_url: 'http://xpaperchallenge.org/cv/'
     company_logo: cvpaper
@@ -46,7 +46,7 @@ experience:
     date_start: '2021-05-06'
     date_end: ''
 
-  - title: Intern (Engineer)
+  - title: Engineering Intern
     company: Tenchijin Inc.
     company_url: 'https://tenchijin.co.jp'
     company_logo: tenthijin
@@ -54,7 +54,7 @@ experience:
     date_start: '2020-08-21'
     date_end: '2024-03-31'
 
-  - title: Full Time (Data Scientist)
+  - title: Data Scientist (Full-time)
     company: Tenchijin Inc.
     company_url: 'https://tenchijin.co.jp'
     company_logo: tenthijin
@@ -62,7 +62,7 @@ experience:
     date_start: '2024-04-01'
     date_end: '2026-04-30'
 
-  - title: Full Time (AI Tech Lead)
+  - title: AI Tech Lead (Full-time)
     company: Tenchijin Inc.
     company_url: 'https://tenchijin.co.jp'
     company_logo: tenthijin
