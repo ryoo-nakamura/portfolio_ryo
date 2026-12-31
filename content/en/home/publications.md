@@ -82,7 +82,7 @@ design:
   </div>
   <div class="col-md-6">
     <h4 style="margin-bottom: 0px;">・Pre-training Vision Transformers with Very Limited Synthesized Images</h4>
-    <span style="font-size: 80%"><strong>Ryo Nakamura</strong>1,2, Hirokatsu Kataoka 1, Sora Takashima 3, MARTINEZ-NORIEGA Edgar Josafat 3, Rio Yokota 3, Nakamasa Inoue3 (1. AIST, 2. Fukuoka Univ., 3. Tokyo Institute of Technology), International Conference on Computer Vision 2023 (ICCV 2023)</span>
+    <span style="font-size: 80%"><strong>Ryo Nakamura</strong>1,2, Hirokatsu Kataoka 1, Sora Takashima 3, Edgar Josafat Martinez-Noriega 3, Rio Yokota 3, Nakamasa Inoue3 (1. AIST, 2. Fukuoka Univ., 3. Tokyo Institute of Technology), International Conference on Computer Vision 2023 (ICCV 2023)</span>
     <br><a class="btn btn-outline-primary btn-page-header btn-sm mt-1" href="https://arxiv.org/abs/2307.14710" target="_blank" rel="noopener"><i class="ai ai-arxiv mr-1"></i>Preprint</a>
   </div>
 </div>
@@ -135,7 +135,7 @@ design:
 
 <div class="row mb-0">
   <div class="col-12">
-    <h4 style="margin-bottom: 0px;">・Research and Development on Ka-band Satellite Control for Diverse Use Cases - Communication Demand and Line Condition Prediction Technology</h4>
+    <h4 style="margin-bottom: 0px;">・Research and Development of Ka-Band Satellite Control for Diverse Use Cases: Predicting Communication Demand and Link Conditions</h4>
     <span style="font-size: 80%">Ayako Kimura, Atsushi Ueda, Yutaka Kawashima, Qu Wanding, Shunsuke Kogure, Kenichi Sasaki, Sarah Nakama Yoko, <strong>Ryo Nakamura</strong>, Hideto Horie (Tenchijin Inc.), 2021 IEICE General Conference, 2021/3/9</span>
   </div>
 </div>
@@ -144,8 +144,8 @@ design:
 
 <div class="row mb-0">
   <div class="col-12">
-    <h4 style="margin-bottom: 0px;">・Target Region Extraction Using Asymmetry of Training Image Set</h4>
-    <span style="font-size: 80%"><strong>Ryo Nakamura</strong>, Yoshiaki Ueda, Jun Fujiki, Masaru Tanaka (Fukuoka Univ.), Pattern Recognition and Media Understanding (PRMU), 2019/3/17</span>
+    <h4 style="margin-bottom: 0px;">・Object Area Extraction with Biased Training Data Set</h4>
+    <span style="font-size: 80%"><strong>Ryo Nakamura</strong>, Yoshiaki Ueda, Jun Fujiki, Masaru Tanaka (Fukuoka Univ.), IEICE Technical Committee on Pattern Recognition and Media Understanding (PRMU), 2019/3/17</span>
   </div>
 </div>
 
@@ -153,8 +153,8 @@ design:
 
 <div class="row mb-0">
   <div class="col-12">
-    <h4 style="margin-bottom: 0px;">・Aperture Synthesis Using CNN - Toward Reducing Annotation Work</h4>
-    <span style="font-size: 80%"><strong>Ryo Nakamura</strong>, Masaru Tanaka, Jun Fujiki, Yoshiaki Ueda (Fukuoka Univ.), Neurocomputing Research Group (NC), 2019/12/06</span>
+    <h4 style="margin-bottom: 0px;">・CNN with Aperture Synthesis: Toward Making Annotation Tasks Simpler and Easier</h4>
+    <span style="font-size: 80%"><strong>Ryo Nakamura</strong>, Masaru Tanaka, Jun Fujiki, Yoshiaki Ueda (Fukuoka Univ.), IEICE Technical Committee on Neurocomputing (NC), 2019/12/06</span>
   </div>
 </div>
 
